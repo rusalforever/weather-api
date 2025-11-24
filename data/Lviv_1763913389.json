@@ -1,0 +1,44 @@
+{
+  "coord": {
+    "lon": 24.0232,
+    "lat": 49.8383
+  },
+  "weather": [
+    {
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": -0.27,
+    "feels_like": -4.12,
+    "temp_min": -0.27,
+    "temp_max": -0.27,
+    "pressure": 1014,
+    "humidity": 96,
+    "sea_level": 1014,
+    "grnd_level": 976
+  },
+  "visibility": 2388,
+  "wind": {
+    "speed": 3.34,
+    "deg": 267,
+    "gust": 8.67
+  },
+  "clouds": {
+    "all": 100
+  },
+  "dt": 1763913351,
+  "sys": {
+    "country": "UA",
+    "sunrise": 1763876927,
+    "sunset": 1763908332
+  },
+  "timezone": 7200,
+  "id": 702550,
+  "name": "Lviv",
+  "cod": 200
+}
